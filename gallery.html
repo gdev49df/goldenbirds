@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Галерея — Golden Birds</title>
+<meta name="description" content="Фото зала, террасы и блюд паназиатского ресторана Golden Birds в Астане.">
+<meta property="og:title" content="Галерея — Golden Birds">
+<meta property="og:description" content="Фото зала, террасы и блюд паназиатского ресторана Golden Birds в Астане.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.svg">
+<meta name="theme-color" content="#14211d">
+<link rel="canonical" href="https://gdev49df.github.io/goldenbirds/gallery.html">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC&text=%E9%87%91%E9%B8%9F&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="gallery">
+<header id="site-header" class="site-header"></header>
+<main id="main">
+
+<section class="page-head"><div class="wrap"><h1 data-i18n="gallery.h1"></h1><p class="lead" data-i18n="gallery.lead"></p></div><div class="bird-mark" data-bird></div></section>
+<div class="wrap">
+  <div class="menu-filters" id="gfilters" role="group">
+    <button class="chip" type="button" data-g="all" aria-pressed="true" data-i18n="f.all"></button>
+    <button class="chip" type="button" data-g="interior" aria-pressed="false" data-i18n="g.interior"></button>
+    <button class="chip" type="button" data-g="terrace" aria-pressed="false" data-i18n="g.terrace"></button>
+    <button class="chip" type="button" data-g="food" aria-pressed="false" data-i18n="g.food"></button>
+    <button class="chip" type="button" data-g="events" aria-pressed="false" data-i18n="g.events"></button>
+  </div>
+  <div class="gallery" id="grid"></div>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="close" type="button" data-i18n-aria="lb.close">×</button>
+  <div><div id="lb-img"></div><p id="lb-cap"></p></div>
+</div>
+
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+<script src="js/i18n.js"></script>
+<script src="data/extra.js"></script>
+<script src="data/menu.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

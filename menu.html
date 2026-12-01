@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Меню — Golden Birds, Астана</title>
+<meta name="description" content="Меню паназиатского ресторана Golden Birds: утка по-пекински, суши и роллы, рамен, том-ям, фо-бо, вок, кукси. Заказ навынос через WhatsApp.">
+<meta property="og:title" content="Меню — Golden Birds, Астана">
+<meta property="og:description" content="Меню паназиатского ресторана Golden Birds: утка по-пекински, суши и роллы, рамен, том-ям, фо-бо, вок, кукси. Заказ навынос через WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.svg">
+<meta name="theme-color" content="#14211d">
+<link rel="canonical" href="https://gdev49df.github.io/goldenbirds/menu.html">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC&text=%E9%87%91%E9%B8%9F&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+<header id="site-header" class="site-header"></header>
+<main id="main">
+
+<section class="page-head"><div class="wrap"><h1 data-i18n="menu.h1"></h1><p class="lead" data-i18n="menu.lead"></p></div><div class="bird-mark" data-bird></div></section>
+<div class="wrap menu-layout">
+  <nav class="menu-cats" id="cats" aria-label="Категории"></nav>
+  <div>
+    <label class="sr-only" for="search" data-i18n="menu.search"></label>
+    <input class="menu-search" id="search" type="search" data-i18n-ph="menu.search" autocomplete="off">
+    <div class="menu-filters" id="filters" role="group">
+      <button class="chip" type="button" data-f="all" aria-pressed="true" data-i18n="f.all"></button>
+      <button class="chip" type="button" data-f="hit" aria-pressed="false" data-i18n="f.hit"></button>
+      <button class="chip" type="button" data-f="spicy" aria-pressed="false" data-i18n="f.spicy"></button>
+      <button class="chip" type="button" data-f="veg" aria-pressed="false" data-i18n="f.veg"></button>
+    </div>
+    <div id="list" aria-live="polite"></div>
+  </div>
+</div>
+<button class="btn cart-fab" id="cart-fab" type="button"><span data-i18n="cart.btn"></span><span class="cart-count" id="cart-count">0</span></button>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="cart-h">
+  <div class="drawer-head"><h2 id="cart-h" data-i18n="cart.h"></h2><button class="close" type="button" data-i18n-aria="cart.close">×</button></div>
+  <div class="drawer-body" id="cart-body"></div>
+  <div class="drawer-foot">
+    <div class="total"><span data-i18n="cart.total"></span><span id="cart-total">0 ₸</span></div>
+    <div class="field"><label for="cart-name" data-i18n="cart.name"></label><input id="cart-name" autocomplete="name"></div>
+    <div class="field"><label for="cart-time" data-i18n="cart.time"></label><input id="cart-time" type="time"></div>
+    <button class="btn" id="cart-send" type="button" data-i18n="cart.send"></button>
+    <p class="form-note" data-i18n="cart.note" style="margin:0"></p>
+  </div>
+</aside>
+
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+<script src="js/i18n.js"></script>
+<script src="data/extra.js"></script>
+<script src="data/menu.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

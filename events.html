@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Банкеты и мероприятия — Golden Birds, Астана</title>
+<meta name="description" content="Банкеты, дни рождения, корпоративы и тои в паназиатском ресторане Golden Birds. Заявка через WhatsApp.">
+<meta property="og:title" content="Банкеты и мероприятия — Golden Birds, Астана">
+<meta property="og:description" content="Банкеты, дни рождения, корпоративы и тои в паназиатском ресторане Golden Birds. Заявка через WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.svg">
+<meta name="theme-color" content="#14211d">
+<link rel="canonical" href="https://gdev49df.github.io/goldenbirds/events.html">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Yeseva+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC&text=%E9%87%91%E9%B8%9F&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="events">
+<header id="site-header" class="site-header"></header>
+<main id="main">
+
+<section class="page-head"><div class="wrap"><h1 data-i18n="events.h1"></h1><p class="lead" data-i18n="events.lead"></p></div><div class="bird-mark" data-bird></div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+  <h2 data-i18n="events.formats"></h2>
+  <div class="facts">
+    <div class="fact"><h3 data-i18n="ev.bday.h"></h3><p data-i18n="ev.bday.p"></p></div>
+    <div class="fact"><h3 data-i18n="ev.corp.h"></h3><p data-i18n="ev.corp.p"></p></div>
+    <div class="fact"><h3 data-i18n="ev.toi.h"></h3><p data-i18n="ev.toi.p"></p></div>
+    <div class="fact"><h3 data-i18n="ev.terrace.h"></h3><p data-i18n="ev.terrace.p"></p></div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2 data-i18n="events.how"></h2>
+  <ol class="steps">
+    <li><strong data-i18n="how.1.h"></strong><span data-i18n="how.1.p"></span></li>
+    <li><strong data-i18n="how.2.h"></strong><span data-i18n="how.2.p"></span></li>
+    <li><strong data-i18n="how.3.h"></strong><span data-i18n="how.3.p"></span></li>
+  </ol>
+</div></section>
+<section class="section"><div class="wrap" style="max-width:820px">
+  <div class="panel">
+    <h2 data-i18n="events.form"></h2>
+    <form class="form" id="event-form" novalidate>
+      <div class="field full"><span class="muted" data-i18n="f.format" style="font-size:.95rem"></span>
+        <div class="seg">
+          <label><input type="radio" name="format" value="День рождения" checked><span data-i18n="ev.bday.h"></span></label>
+          <label><input type="radio" name="format" value="Корпоратив"><span data-i18n="ev.corp.h"></span></label>
+          <label><input type="radio" name="format" value="Той / семейный праздник"><span data-i18n="ev.toi.h"></span></label>
+          <label><input type="radio" name="format" value="Вечер на террасе"><span data-i18n="ev.terrace.h"></span></label>
+        </div></div>
+      <div class="field"><label for="f-date" data-i18n="f.date"></label><input id="f-date" name="date" type="date" required></div>
+      <div class="field"><label for="f-guests" data-i18n="f.guests"></label><input id="f-guests" name="guests" type="number" min="5" max="300" value="20"></div>
+      
+      <div class="field"><label for="f-name" data-i18n="f.name"></label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="f-phone" data-i18n="f.phone"></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7" required></div>
+      <div class="field full"><label for="f-comment" data-i18n="f.comment"></label><textarea id="f-comment" name="comment"></textarea></div>
+      <p class="form-error full" role="alert"></p>
+      <div class="full"><button class="btn" type="submit" data-i18n="events.send"></button></div>
+    </form>
+  </div>
+</div></section>
+
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+<script src="js/i18n.js"></script>
+<script src="data/extra.js"></script>
+<script src="data/menu.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
